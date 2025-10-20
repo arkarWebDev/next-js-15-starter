@@ -1,36 +1,52 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🚀 Next.js 15 Crash Course
 
-## Getting Started
+A brief description of what this project does and who it's for
 
-First, run the development server:
+Welcome to this beginner-friendly crash course on **Next.js 15**!  
+In this video, you'll learn how to build modern, fast, and scalable web apps using the latest features in the Next.js framework.
+
+## 🧠 What You'll Learn
+
+- Introduction to Next.js and how it fits into modern web development
+- Exploring and creating a new Next.js project
+- Understanding project structure and file organization
+- Routing: static, dynamic, and nested routes
+- Using the `Link` component for client-side navigation
+- Styling layouts and components
+- Optimizing images with the built-in `Image` component
+- Data fetching using React Server Components
+- Working with dynamic routes and accessing URL parameters
+- Handling "not found" pages and fallbacks
+- Performing server actions and revalidating paths
+- Understanding the difference between Server and Client Components
+
+## 🛠️ Get Started
+
+To follow along with the video:
 
 ```bash
+npx create-next-app@latest my-app
+cd my-app
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Requirements: Node.js 18+
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 📚 Want to Learn More?
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+For a deeper dive into Next.js 15:
 
-## Learn More
+[👉 Next.js 15 – Full Course](https://www.codehubmm.com/courses)
 
-To learn more about Next.js, take a look at the following resources:
+Includes advanced topics like authentication, deployment, middleware, caching, and production-ready patterns.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 🔗 Official Docs
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+[Next.js Documentation](https://nextjs.org/)
 
-## Deploy on Vercel
+[Drizzle ORM](https://www.codehubmm.com/courses)
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Thanks for checking out the crash course!
+👍 Like • 🔁 Share • 🔔 Subscribe if you found it helpful.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Happy building! 🧑‍💻🔥
